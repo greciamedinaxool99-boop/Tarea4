@@ -1,0 +1,70 @@
+---
+title: Cuestionario sobre dplyr
+subtitle: "Tarea 4"
+author: "Grecia Estefanía Medina Xool"
+date: "29/10/2025"
+output:
+    prettydoc::html_pretty:
+      theme: hpstr
+      highlight: vignette
+---
+
+# 1. ¿Cómo se llama el paquete de R desarrollado por Hadley Wickham y colegas en Posit, que proporciona un conjunto completo de funciones para resolver desafíos comunes de manipulación de datos?
+El paquete se llama {dplyr}, desarrollado por Hadley Wickham y colegas de Posit (antes RStudio)
+
+# 2. Mencione una de las dos razones principales por las que el autor considera importante aprender primero la manipulación de datos con R base antes de pasar a {dplyr}.
+Una de las razones principales es que aprender R base primero ayuda a entender mejor cómo funciona R internamente y permite trabajar sin depender de paquetes externos
+
+# 3. ¿Qué término se usa para describir el código de {dplyr} en comparación con el código R base, refiriéndose a su facilidad de entendimiento y estructura?
+El código de {dplyr} se describe como “legible” o “declarativo”, porque su sintaxis es más clara y estructurada que la del R base
+
+# 4. Para que un data frame sea considerado "tidy data", ¿dónde debe estar ubicada cada variable?
+En un tidy data, cada variable debe ocupar una columna
+
+# 5. ¿Con qué nombre genérico (de tres letras) le gusta al autor nombrar los data frames en R para facilitar la reutilización del código?
+El autor menciona que le gusta usar tres letras en minúsculas (por ejemplo, df_) como nombre genérico para los data frames, normalmente abreviaciones del conjunto de datos (ejemplo: df_iris)
+
+# 6. ¿Cuál es la función del operador pipe (|>) cuando se aplica a un data frame y una función de {dplyr}?
+El operador pipe (|>)  sirve para encadenar operaciones, pasando el resultado de una función como entrada a la siguiente, facilitando la lectura del código
+
+# 7. ¿Qué función específica de {dplyr} se utiliza para seleccionar observaciones (filas) basándose en una condición (como un valor cuantitativo mayor a 4000)?
+La función que se utiliza para seleccionar observaciones (filas) según una condición es filter()
+
+# 8. Si se utiliza la función filter(), ¿qué operador se usa para combinar dos condiciones si ambas deben ser alternativas (es decir, que se cumpla la primera O la segunda)?
+Dentro de filter(), el operador para condiciones alternativas (O) es |
+
+# 9. ¿Qué función de {dplyr} se utiliza para seleccionar o eliminar variables (columnas) por sus nombres o posiciones?
+La función usada para seleccionar o eliminar variables (columnas) por nombre o posición es select()
+
+# 10. Si se usa la función select() para eliminar una columna, ¿qué signo se coloca delante del nombre o posición de la variable?
+Para eliminar una columna con select(), se coloca el signo menos (-) delante del nombre o posición de la variable
+
+# 11. ¿Qué función se utiliza para cambiar el nombre de una o más variables?
+La función que se usa para cambiar el nombre de una o más variables es rename()
+
+# 12. Al usar la función rename(), ¿cuál de los dos nombres se escribe primero: el nombre antiguo o el nuevo nombre de la variable?
+Primero se escribe el nuevo nombre, seguido del antiguo (ejemplo: rename(nuevo = antiguo))
+
+# 13. ¿Qué función se utiliza para crear una nueva variable (por ejemplo, dividiendo una variable existente entre 1000) o para modificar una variable?
+La función utilizada para crear o modificar una variable es mutate()
+
+# 14. ¿Qué función de {dplyr} se utiliza para ordenar las observaciones del data frame?
+Para ordenar las observaciones del data frame se utiliza la función arrange()
+
+# 15. Por defecto, ¿en qué orden (ascendente o descendente) ordena las observaciones la función arrange()?
+Por defecto, arrange() ordena las observaciones en orden ascendente
+
+# 16. ¿Qué función se utiliza para extraer un conjunto de filas basándose en sus números de posición (ej. las filas 2, 5 y 37)?
+La función para extraer filas por número de posición es slice()
+
+# 17. ¿Qué función se utiliza para obtener una muestra aleatoria basada en un número fijo de filas (por ejemplo, 3 filas)?
+Para obtener una muestra aleatoria con un número fijo de filas se usa slice_sample(n = …)
+
+# 18. ¿Qué función se utiliza para reducir un conjunto de observaciones a una única medida descriptiva, como la media o la desviación estándar?
+Para reducir un conjunto de observaciones a una sola medida (como la media) se usa summarise() (o summarize())
+
+# 19. ¿Qué función se utiliza para modificar la forma en que las operaciones de resumen se realizan, haciendo que se ejecuten separadamente para cada subconjunto de filas definido (por ejemplo, por especie)?
+Para realizar resúmenes por grupos se utiliza la función group_by()
+
+# 20. ¿Qué función, que se utiliza junto con mutate(), se recomienda para crear una nueva variable categórica que solo puede tomar dos niveles ("High" o "Low")?
+Para crear una variable categórica binaria junto con mutate(), se recomienda usar if_else()
